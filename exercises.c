@@ -102,7 +102,7 @@ void copia_pila(Stack* P1, Stack* P2) {
       pop(pilaux);
       nuevopunt=top(pilaux);
    }
-   return P2;
+   free(pilaux);
 }
 
 /*
