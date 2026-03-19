@@ -55,7 +55,7 @@ int sumaLista(List *L) {
    int suma=0;
    int *num=first(L);
    while(num!=NULL){
-      suma+=num;
+      suma+=*num;
       num=next(L);
    }
    return suma;
@@ -73,7 +73,7 @@ posiciona en el elemento anterior.
 void eliminaElementos(List*L, int elem){
    int *dato=first(L);
    while(dato!=NULL){
-      if(dato==elem){
+      if(dato*==elem){
          popCurrent(L);
       }
       dato=next(L);
