@@ -52,7 +52,13 @@ Crea una función que reciba una lista de enteros (int*) y
 retorne la suma de sus elementos.
 */
 int sumaLista(List *L) {
-   return 0;
+   int suma=0;
+   int *num=first(L);
+   while(num!=NULL){
+      suma+=num;
+      num=next(L);
+   }
+   return suma;
 }
 
 /*
@@ -65,7 +71,13 @@ posiciona en el elemento anterior.
 */
 
 void eliminaElementos(List*L, int elem){
-
+   int *dato=first(L);
+   while(dato!=NULL){
+      if(dato==elem){
+         popCurrent(L);
+      }
+      dato=next(L);
+   }
 }
 
 /*
