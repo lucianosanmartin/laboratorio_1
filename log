@@ -35,3 +35,9 @@ exercises.c:76:16: error: expected expression before ‘==’ token
    76 |       if(dato* == elem){
       |                ^~
 f1ab612
+Thu Mar 19 07:25:57 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  2|3
+total_score: 30/70
+43eeb2d
