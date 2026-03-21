@@ -117,7 +117,24 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 0 en caso contrario.
 */
 
-int parentesisBalanceados(char *cadena) {
-   return 0;
+int parentesisBalanceados(char *cadena){
+    char pila[MAX];
+    int top=-1;
+    for(int i=0;cadena[i]!='\0';i++){
+        char cad=cadena[i];
+        if (cad=='(' || cad=='{' || cad=='['){
+            pila[++top]=cad;
+        }
+        else if(cad==')' || cad=='}' || cad==']'){
+            if(top==-1){
+                return 0;
+            }
+            char ultimo=pila[top--];
+            if ((cad==')' && ultimo!='(') || (cad=='}' && ultimo!='{') || (cad==']' && ultimo!='[')){
+                return 0;
+            }
+        }
+    }
+    return(top==-1) ? 1 : 0;
 }
 
