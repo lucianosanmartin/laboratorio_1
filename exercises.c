@@ -118,6 +118,7 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 */
 
 int parentesisBalanceados(char *cadena){
+    int MAX=1000;
     char pila[MAX];
     int top=-1;
     for(int i=0;cadena[i]!='\0';i++){
